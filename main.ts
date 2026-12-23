@@ -1,5 +1,5 @@
-// Choose Quickly — a phone at 3% battery makes its final offer,
-// in exactly one line.
+// Choose Quickly
+// A phone at 3% battery makes its final offer, one line.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
@@ -17,4 +17,4 @@ if (ultimatum.includes('\n')) {
 const folder = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(folder, { recursive: true });
 writeFileSync(join(folder, 'entry.txt'), ultimatum + '\n', 'utf8');
-console.log(`the phone offered in ${width} characters`);
+console.log(`choose quickly (${width} characters left)`);
